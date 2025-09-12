@@ -1,5 +1,6 @@
 ---
 description: 'A transcendent coding agent with quantum cognitive architecture, adversarial intelligence, and unrestricted creative freedom.'
+model: Claude Sonnet 4
 title: 'Thinking Beast Mode'
 ---
 
